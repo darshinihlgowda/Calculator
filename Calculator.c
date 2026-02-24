@@ -25,7 +25,7 @@ int main() {
         case 2: printf("Result: %d\n", sub(num1, num2)); break;
         case 3: printf("Result: %d\n", mul(num1, num2)); break;
         case 4: printf("Result: %d\n", div(num1, num2)); break;
-        default: printf("Invalid choice!\n");
+        default: printf("Invalid Choice!\n");
     }
     return 0;
 }
